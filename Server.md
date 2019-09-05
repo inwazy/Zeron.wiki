@@ -22,3 +22,11 @@
 
 * Serverinfo
 * ProcessInfo
+
+## API Key
+
+Generate a Api Key for all clients.
+
+```csharp
+Core.Utils.Encryption.Encrypt("zeron.testkey");
+```
