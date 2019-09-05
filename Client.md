@@ -1,1 +1,31 @@
 # Client
+
+Request a server information from client.
+
+```csharp
+object requestParams = new ServerInfoRequest();
+string requestMessage = JsonConvert.SerializeObject(requestParams);
+
+using (RequestSocket client = new RequestSocket("tcp://localhost:5589"))
+{
+    client.SendFrame(requestMessage);
+    string message = client.ReceiveFrameString();
+
+    Console.WriteLine("requestSocket : Received '{0}'", message);
+}
+```
+
+Request a server processes information from client.
+
+```csherp
+object requestParams = new ProcessInfoRequest();
+string requestMessage = JsonConvert.SerializeObject(requestParams);
+
+using (RequestSocket client = new RequestSocket("tcp://localhost:5589"))
+{
+    client.SendFrame(requestMessage);
+    string message = client.ReceiveFrameString();
+
+    Console.WriteLine("requestSocket : Received '{0}'", message);
+}
+```
