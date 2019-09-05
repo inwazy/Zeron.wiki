@@ -1,5 +1,23 @@
 # Server
 
+## Application Config
+
+| Properties | Description |
+| --- | --- |
+| `app_api_key`                 | API key for clients |
+| `deploy_app_title`            | Application Title |
+| `deploy_app_debug`            | Application debug mode |
+| `deploy_srvice_name`          | Application service name |
+| `deploy_service_description`  | Application service description |
+| `deploy_service_displayname`  | Application service display name |
+| `deploy_service_instancename` | Application service instance name |
+| `zmq_pub_enabled`             | Zmq publisher enabled |
+| `zmq_pub_addr`                | Zmq publisher bind address |
+| `zmq_sub_enabled`             | Zmq subscribe enabled |
+| `zmq_sub_addr`                | Zmq subscribe connect to server address |
+| `zmq_rep_enabled`             | Zmq response enabled |
+| `zmq_rep_addr`                | Zmq response bind address |
+
 ## Managed Services
 
 * Serverinfo
