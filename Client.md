@@ -17,7 +17,7 @@ using (RequestSocket client = new RequestSocket("tcp://localhost:5589"))
 
 Request a server processes information from client.
 
-```csherp
+```csharp
 object requestParams = new ProcessInfoRequest();
 string requestMessage = JsonConvert.SerializeObject(requestParams);
 
