@@ -2,6 +2,15 @@
 
 ## ZMQ REP/REQ
 
+Prepare a request Api key.
+
+```csharp
+object requestParams = new ServerInfoRequest
+{
+    APIKey = clientRequestKey
+};
+```
+
 Request a server information from client.
 
 ```csharp
