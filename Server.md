@@ -1,5 +1,15 @@
 # Server
 
+## Windows Service
+
+Run Zeron.Demand as Windows Service via command line.
+
+`Zeron.Demand install`
+
+Uninstall Zeron.Demand from PC.
+
+`Zeron.Demand uninstall`
+
 ## Application Config
 
 | Properties | Description |
