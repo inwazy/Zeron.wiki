@@ -6,7 +6,7 @@ Run Zeron.Demand as Windows Service via command line.
 
 `Zeron.Demand install`
 
-Uninstall Zeron.Demand from PC.
+Uninstall Zeron.Demand from PC via command line..
 
 `Zeron.Demand uninstall`
 
