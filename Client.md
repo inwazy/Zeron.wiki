@@ -43,7 +43,7 @@ using (RequestSocket client = new RequestSocket("tcp://localhost:5589"))
 }
 ```
 
-Request a server to install a Git from client.
+Request a server to install a Git from client. This method can install Git between multiple computers.
 
 ```csharp
 object installGitRequestParams = new InstallGitRequest
