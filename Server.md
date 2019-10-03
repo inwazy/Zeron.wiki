@@ -36,6 +36,7 @@ Uninstall Zeron.Demand from PC via command line..
 * Serverinfo
 * ProcessInfo
 * InstallGit
+* InstallSevenZip
 
 ## API Key
 
