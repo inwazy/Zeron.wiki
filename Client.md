@@ -63,3 +63,24 @@ using (RequestSocket client = new RequestSocket("tcp://localhost:5589"))
     Console.WriteLine("InstallGitRequest : Received '{0}'", message);
 }
 ```
+
+Request a server to install a K-Lite from client. This method can install Git between multiple computers.
+
+```csharp
+object installKLiteRequestParams = new InstallKLiteRequest
+{
+    APIKey = clientRequestKey
+};
+
+string installKLiteRequestMessage = JsonConvert.SerializeObject(installKLiteRequestParams);
+
+using (RequestSocket client = new RequestSocket("tcp://localhost:5589"))
+{
+    client.SendFrame(installKLiteRequestMessage);
+
+    string message = client.ReceiveFrameString();
+
+    Console.WriteLine();
+    Console.WriteLine("InstallKLiteRequest : Received '{0}'", message);
+}
+```
