@@ -43,6 +43,7 @@ Zeron.Demand uninstall
 * InstallSevenZip
 * InstallKLite
 * InstallCCleaner
+* InstallDefraggler
 
 ## API Key
 
