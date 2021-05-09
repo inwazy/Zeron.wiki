@@ -44,6 +44,7 @@ Zeron.Demand uninstall
 * InstallKLite
 * InstallCCleaner
 * InstallDefraggler
+* InstallFirefox
 
 ## API Key
 
