@@ -1,4 +1,4 @@
 Welcome to the Zeron wiki!
 
-- [Server](https://github.com/inwazy/Zeron/wiki/Server)
-- [Client](https://github.com/inwazy/Zeron/wiki/Client)
+- [Response Server](https://github.com/inwazy/Zeron/wiki/Server)
+- [Request Client](https://github.com/inwazy/Zeron/wiki/Client)
