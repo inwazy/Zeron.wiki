@@ -9,7 +9,9 @@ string clientRequestKey = "8TAoVPkmYaphto4LFTCtKw==";
 
 object requestParams = new ServerInfoRequest
 {
-    APIKey = clientRequestKey
+    APIKey = clientRequestKey,
+    APIName = "",
+    Async = false
 };
 ```
 
