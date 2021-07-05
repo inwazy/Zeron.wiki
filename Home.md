@@ -1,4 +1,6 @@
 Welcome to the Zeron wiki!
 
+Zeron can be used as a Rep/Req service, and the client send an APIs request to execute commands.
+
 - [Response Server](https://github.com/inwazy/Zeron/wiki/Response-Server)
 - [Request Client](https://github.com/inwazy/Zeron/wiki/Request-Client)
