@@ -18,22 +18,29 @@ Zeron.Demand uninstall
 
 | Properties | Type | Description |
 | --- | --- | --- |
-| `app_api_key`                 | String | API key for clients |
-| `deploy_app_title`            | String | Application Title |
-| `deploy_app_debug`            | Boolean | Application debug mode |
-| `deploy_srvice_name`          | String | Application service name |
-| `deploy_service_description`  | String | Application service description |
-| `deploy_service_displayname`  | String | Application service display name |
-| `deploy_service_instancename` | String | Application service instance name |
-| `zmq_pub_enabled`             | Boolean | Zmq publisher enabled |
-| `zmq_pub_addr`                | String | Zmq publisher bind address |
-| `zmq_pub_api_key`             | String | Zmq publisher api key |
-| `zmq_sub_enabled`             | Boolean | Zmq subscribe enabled |
-| `zmq_sub_addr`                | String | Zmq subscribe connect to server address |
-| `zmq_sub_api_key`             | String | Zmq subscribe api key |
-| `zmq_rep_enabled`             | Boolean | Zmq response enabled |
-| `zmq_rep_addr`                | String | Zmq response bind address |
-| `zmq_rep_api_key`             | String | Zmq response api key |
+| `app_api_key`                   | String | API key for clients |
+| `deploy_app_title`              | String | Application Title |
+| `deploy_app_debug`              | Boolean | Application debug mode |
+| `deploy_srvice_name`            | String | Application service name |
+| `deploy_service_description`    | String | Application service description |
+| `deploy_service_displayname`    | String | Application service display name |
+| `deploy_service_instancename`   | String | Application service instance name |
+| `zmq_pub_enabled`               | Boolean | Zmq publisher enabled |
+| `zmq_pub_addr`                  | String | Zmq publisher bind address |
+| `zmq_pub_api_key`               | String | Zmq publisher api key |
+| `zmq_sub_enabled`               | Boolean | Zmq subscribe enabled |
+| `zmq_sub_addr`                  | String | Zmq subscribe connect to server address |
+| `zmq_sub_api_key`               | String | Zmq subscribe api key |
+| `zmq_rep_enabled`               | Boolean | Zmq response enabled |
+| `zmq_rep_addr`                  | String | Zmq response bind address |
+| `zmq_rep_api_key`               | String | Zmq response api key |
+| `mail_host`                     | String | Email provider host |
+| `mail_port`                     | Integer | Email provider port |
+| `mail_user_login`               | String | Email provider user login |
+| `mail_user_password`            | String | Email provider user password |
+| `mail_sender_name`              | String | Email provider sender name |
+| `mail_sender_address`           | String | Email provider sender address |
+| `mail_recipients_administrator` | String | Email recipients |
 
 ## Managed Services
 
