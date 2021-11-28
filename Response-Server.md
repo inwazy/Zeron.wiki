@@ -46,12 +46,15 @@ Zeron.Demand uninstall
 
 * Serverinfo
 * ProcessInfo
-* InstallGit
-* InstallSevenZip
-* InstallKLite
-* InstallCCleaner
-* InstallDefraggler
-* InstallFirefox
+* ManagedPackage
+
+### Managed Package
+* install git
+* install sevenzip
+* install klite
+* install ccleaner
+* install defraggler
+* install firefox
 
 ## API Key
 
