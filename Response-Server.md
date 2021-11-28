@@ -34,6 +34,8 @@ Zeron.Demand uninstall
 | `zmq_rep_enabled`               | Boolean | Zmq response enabled |
 | `zmq_rep_addr`                  | String | Zmq response bind address |
 | `zmq_rep_api_key`               | String | Zmq response api key |
+| `mp_db_source_file`             | String | Repo db file path |
+| `mp_repo_temp_path`             | String | Repo downloaded file temp path |
 | `mail_host`                     | String | Email provider host |
 | `mail_port`                     | Integer | Email provider port |
 | `mail_user_login`               | String | Email provider user login |
