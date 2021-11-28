@@ -56,6 +56,12 @@ Zeron.Demand uninstall
 * install defraggler
 * install firefox
 
+### Managed Repo Database
+
+```bash
+Resource\appdb-windows.db
+```
+
 ## API Key
 
 Generate a Api Key for all clients.
