@@ -16,7 +16,7 @@ object requestParams = new ServerInfoRequest
 Request a server information from client.
 
 ```csharp
-object requestParams = new ServerInfoRequest();
+object requestParams = new ServerInfoImpl();
 string requestMessage = JsonConvert.SerializeObject(requestParams);
 
 using (RequestSocket client = new RequestSocket("tcp://localhost:5589"))
@@ -31,7 +31,7 @@ using (RequestSocket client = new RequestSocket("tcp://localhost:5589"))
 Request a server processes information from client.
 
 ```csharp
-object requestParams = new ProcessInfoRequest();
+object requestParams = new ProcessInfoImpl();
 string requestMessage = JsonConvert.SerializeObject(requestParams);
 
 using (RequestSocket client = new RequestSocket("tcp://localhost:5589"))
@@ -43,65 +43,23 @@ using (RequestSocket client = new RequestSocket("tcp://localhost:5589"))
 }
 ```
 
-Request a server to install a Git from client. This method can install Git between multiple computers.
+Request a server managedpackage from client.
 
 ```csharp
-object installGitRequestParams = new InstallGitRequest
-{
-    APIKey = clientRequestKey
+object requestParams = new ManagedPackageImpl{
+    Command = "install git"
 };
 
-string installGitRequestMessage = JsonConvert.SerializeObject(installGitRequestParams);
+string requestMessage = JsonConvert.SerializeObject(requestParams);
 
 using (RequestSocket client = new RequestSocket("tcp://localhost:5589"))
 {
-    client.SendFrame(installGitRequestMessage);
-
+    client.SendFrame(requestMessage);
     string message = client.ReceiveFrameString();
 
-    Console.WriteLine();
-    Console.WriteLine("InstallGitRequest : Received '{0}'", message);
+    Console.WriteLine("requestSocket : Received '{0}'", message);
 }
 ```
 
-Request a server to install a K-Lite from client. This method can install K-Lite between multiple computers.
 
-```csharp
-object installKLiteRequestParams = new InstallKLiteRequest
-{
-    APIKey = clientRequestKey
-};
 
-string installKLiteRequestMessage = JsonConvert.SerializeObject(installKLiteRequestParams);
-
-using (RequestSocket client = new RequestSocket("tcp://localhost:5589"))
-{
-    client.SendFrame(installKLiteRequestMessage);
-
-    string message = client.ReceiveFrameString();
-
-    Console.WriteLine();
-    Console.WriteLine("InstallKLiteRequest : Received '{0}'", message);
-}
-```
-
-Request a server to install a CCleaner from client. This method can install CCleaner between multiple computers.
-
-```csharp
-object installCCleanerRequestParams = new InstallCCleanerRequest
-{
-    APIKey = clientRequestKey
-};
-
-string installCCleanerRequestMessage = JsonConvert.SerializeObject(installCCleanerRequestParams);
-
-using (RequestSocket client = new RequestSocket("tcp://localhost:5589"))
-{
-    client.SendFrame(installCCleanerRequestMessage);
-
-    string message = client.ReceiveFrameString();
-
-    Console.WriteLine();
-    Console.WriteLine("InstallCCleanerRequest : Received '{0}'", message);
-}
-```
