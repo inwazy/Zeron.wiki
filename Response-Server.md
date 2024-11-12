@@ -58,6 +58,8 @@ Zeron.Demand uninstall
 * install ccleaner
 * install defraggler
 * install firefox
+* install foobar2000
+* install adobe-reader
 
 ### Managed Repo Database
 
