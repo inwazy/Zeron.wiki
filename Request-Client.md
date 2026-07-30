@@ -61,5 +61,11 @@ using (RequestSocket client = new RequestSocket("tcp://localhost:5589"))
 }
 ```
 
+## Custom API Key  
 
+```bash
+$env:ZERON_API_KEY = "your-secret-key"
+
+dotnet run --project Zeron.Client
+```
 
