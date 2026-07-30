@@ -88,3 +88,18 @@ Enable SUB socket and send JSON to the agent subscriber address:
   "Command": "list C:\\Logs"
 }
 ```
+
+## Configuration
+
+Key settings in `Zeron.Demand/App.config`:
+
+| Key | Default | Description |
+|-----|---------|-------------|
+| `agent_id` | _(auto)_ | Agent UUID (auto-generated if empty) |
+| `agent_id_file` | `Resource/agent.id` | Identity persistence file |
+| `zmq_rep_addr` | `tcp://*:5589` | REQ/REP bind address |
+| `zmq_rep_api_key` | — | API key(s), separated by `\|` |
+| `zmq_rep_api_scopes` | `*` | RBAC scope rules |
+| `zmq_pub_enabled` | `true` | Enable event publishing |
+| `scheduler_enabled` | `true` | Enable NCrontab scheduler |
+| `audit_enabled` | `true` | Enable audit logging |
