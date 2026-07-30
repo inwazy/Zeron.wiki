@@ -34,3 +34,43 @@ Connect an agent by setting in `Zeron.Demand/App.config`:
 ```
 
 The agent `ReporterServer` sends periodic heartbeats, forwards PUB events to the server, executes pending tasks from heartbeat responses, and reports results via HTTP.
+
+## Web
+
+Run the central server:
+
+```powershell
+dotnet run --project Zeron.Server
+```
+
+Open the dashboard at `http://localhost:5000` and sign in with the default admin account (`admin` / `admin`, configurable in `appsettings.json`).
+
+| Endpoint | Method | Auth | Description |
+|----------|--------|------|-------------|
+| `/api/auth/login` | POST | Public | Dashboard/API login (returns JWT) |
+| `/api/auth/me` | GET | User | Current user profile |
+| `/api/agents/heartbeat` | POST | Agent Key | Agent heartbeat |
+| `/api/agents` | GET | Viewer+ | List agents |
+| `/api/agents/{agentKey}` | PATCH | Admin | Enable/disable agent |
+| `/api/tasks` | POST/GET | Operator+/Viewer+ | Create/list tasks |
+| `/api/tasks/{id}/cancel` | POST | Admin | Cancel task |
+| `/api/tasks/results` | POST | Agent Key | Agent result reporting |
+| `/api/events` | POST/GET | Agent Key / Viewer+ | Event ingest and query |
+
+Dashboard roles:
+
+| Role | Permissions |
+|------|-------------|
+| Admin | Full access, disable agents, cancel tasks |
+| Operator | Create tasks, view agents/events |
+| Viewer | Read-only dashboard |
+
+Agent connection (`Zeron.Demand/App.config`):
+
+```xml
+<add key="server_enabled" value="true" />
+<add key="server_url" value="http://localhost:5000" />
+<add key="server_api_key" value="zeron.testkey" />
+<add key="zmq_sub_enabled" value="true" />
+<add key="zmq_sub_addr" value="tcp://localhost:6000" />
+```
