@@ -17,6 +17,13 @@
 
 Configure allowed APIs in `App.config`:
 
+| Scope | APIs |
+| --- | --- |
+| read | HealthCheck, ServerInfo, ProcessInfo |
+| install | ManagedPackage |
+| write | FileSystem, ServiceControl, Registry, PowerShell |
+| admin | TaskPipeline, Scheduler |
+
 ```xml
 <!-- Allow all (development) -->
 <add key="zmq_rep_api_scopes" value="*" />
