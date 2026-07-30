@@ -75,3 +75,16 @@ Generate a Api Key for all clients.
 ```csharp
 Core.Utils.Encryption.Encrypt("zeron.testkey");
 ```
+
+## Remote Push (SUB)
+
+Enable SUB socket and send JSON to the agent subscriber address:
+
+```json
+{
+  "APIName": "RemoteCommand",
+  "APIKey": "<encrypted-key>",
+  "TargetApi": "FileSystem",
+  "Command": "list C:\\Logs"
+}
+```
