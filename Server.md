@@ -65,6 +65,31 @@ Dashboard roles:
 | Operator | Create tasks, view agents/events |
 | Viewer | Read-only dashboard |
 
+Dashboard: `http://localhost:5000` (default login `admin` / `admin`)
+
+### Offline Alerts (Phase 3c)
+
+When an agent misses heartbeat beyond `HeartbeatTimeoutSeconds` (default 90s), the server:
+
+1. Marks the agent **offline**
+2. Creates an **open alert** (`agent.offline`) — deduplicated per agent
+3. Optionally sends **email** if `AlertEmailEnabled=true` in `appsettings.json`
+4. **Auto-resolves** the alert when the agent heartbeats again
+
+Email settings in `appsettings.json`:
+
+```json
+"AlertEmailEnabled": true,
+"AlertEmailTo": "admin@example.com",
+"SmtpHost": "smtp.example.com",
+"SmtpPort": 587,
+"SmtpUser": "user",
+"SmtpPassword": "password",
+"SmtpFrom": "zeron@example.com"
+```
+
+Dashboard pages: `/alerts`, Agent detail heartbeat history at `/agents/{agentKey}`
+
 Agent connection (`Zeron.Demand/App.config`):
 
 ```xml
