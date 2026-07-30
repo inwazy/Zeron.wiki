@@ -60,6 +60,7 @@ Zeron.Demand uninstall
 * install firefox
 * install foobar2000
 * install adobe-reader
+* status
 
 ### Managed Repo Database
 
